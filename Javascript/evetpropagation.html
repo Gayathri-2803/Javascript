@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 280px;
+            width: 280px;
+            background-color: red;
+            display: flex;;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+        section{
+            height: 60%;
+            width: 70%;
+            background-color: blue;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor:crosshair;
+
+            button{
+                height: 30%;
+                width: 60%;
+                font-size: 25px;
+                background-color: yellow;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>event propagation</h1>
+
+    <div>
+        <section>
+            <button>click</button>
+            </section>
+    </div>
+    <script>
+        let div=document.querySelector('div')
+        let section=document.querySelector('section')
+        let btn=document.querySelector('button')
+
+        div.addEventListener('click',(e)=>{
+            console.log("you clicked on div")
+            e.stopPropagation()
+        },
+    //true
+        )
+    section.addEventListener('cilck',(e)=>{
+        console.log("you clicked on section")
+        e.stopPropagation()
+    },
+    //true
+)
+    btn.addEventListener('click',(e)=>{
+        console.log("you clicked on button")
+            e.stopPropagation()
+    })
+
+    </script>
+    
+</body>
+</html>

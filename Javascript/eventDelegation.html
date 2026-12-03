@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <!-- Event Delegation:  attaching 1 single event listener  -->
+    <h1>Event Delegation</h1>
+    <script>
+        let names=['Anurag','Tejas','Upendra','Satyam',
+                 'Simran','Carol','Manisha','Shafina']
+
+        let ol=document.createElement('ol')
+        names.forEach(el=>{
+            let li=document.createElement('li')
+            li.textContent=el
+            ol.append(li)
+            // li.addEventListener('click',()=>{
+                // console.log(`you cliked on ${li.textContent}`)
+            // })
+        })
+        ol.addEventListener('click',(e)=>{
+            if(e.target.tagName=="LI"){
+                console.log(`you clicked on ${e.target.textContent}`)
+            }
+        })
+        document.body.append(ol)
+
+        let li=document.createElement('li')
+        li.textContent="Anusha"
+        ol.append(li)
+
+        let li2=document.createElement('li')
+        li2.textContent="Nireeksha"
+        ol.append(li2)
+
+        let li3=document.createElement('li')
+        li3.textContent="Monika"
+        ol.append(li3)
+    </script>
+</body>
+</html>

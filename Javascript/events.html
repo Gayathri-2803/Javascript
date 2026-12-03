@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 onclick="console.log('You clicked on h1')">Mouse Events</h1>
+    <h3>
+        Types of Mouse Events <br>
+        click ----> onclick <br>
+        dblclick ----> ondblclick <br>
+        mousemove ----> onmousemove <br>
+        mouseenter ----> onmouseenter <br>
+    </h3>
+
+    <p ondblclick="alert('You clicked on p tag')">Click here</p>
+
+    <button onmouseenter="console.log('You entered into button')">Button 1</button>
+
+    <button onmousemove="console.log('You are moving on the button')">Button 2</button>
+
+    <button onclick="demo()">Click here to execute demo</button>
+
+    <script>
+        function demo(){
+            console.log("Demo executed")
+        }
+    </script>
+
+</body>
+</html>

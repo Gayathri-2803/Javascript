@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>form Events</h1>
+    <h4>using addEventListener method</h4>
+
+    <form action="">
+    <input type="text">
+    <button>submit</button>
+</from>
+
+<script>
+    let form=docuemt.querySelector('from')
+        let input=docuemt.querySelector('input')
+
+//submit
+//input
+//change
+
+//addEventListerner("event",callback,useCapture)
+form.addEventListener('submit',(e)=>{
+e.preventDefault()
+console.log("form submit sucessfully")
+// console.log(input.value)
+})
+form.addEventListener('input',(e)=>{
+e.preventDefault()
+console.log()
+// console.log(input.value)
+})
+form.addEventListener('change',(e)=>{
+e.preventDefault()
+console.log(input.value)
+})
+
+let h1=docuemt.querySelector('h1')
+h1.addEventListener('cilck',()=>{
+    console.log("you clicked on h1")
+})
+
+h1.addEventListener('cilck',()=>{
+    console.log("you clicked twice on h1")
+})
+
+h1.addEventListener('cilck',()=>{
+    console.log("you clicked thrice on h1")
+})
+
+h1.addEventListener('cilck',()=>{
+    console.log("Stop click, waste fellow")
+})
+</script>
+</body>
+</html>z

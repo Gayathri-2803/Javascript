@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>keyboard Events</h1>
+    <!--<h3>
+        1.keypress===>onkeypress
+        2.keydown===>onclickdown
+        3.keyup===>onkeyup
+        </h3 -->
+
+        <h4>keyboard eventsusing dom elemets</h4>
+        <input type="text"> <br><br><br><br>
+
+        <script>
+            let input=docuemts.querySelctor('input')
+            input.onkeypress=(e)=>{
+                console.log('key  is pressed')
+                console.log("you clicked on",e .key)
+            }
+            input.onclickdown=()=>{
+                console.log("key is down")
+            }
+            input.onclickup=()=>{
+                console.log("key is up")
+            }
+
+            //input.onkeyup=()=>{//overirde previous event
+            //console.log("btm jspiders")
+            //}
+        </script>
+</body>
+</html>
